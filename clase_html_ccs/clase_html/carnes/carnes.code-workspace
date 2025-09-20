@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../imagenes"
+		},
+		{
+			"path": "../otros"
+		},
+		{
+			"path": "../pescados"
+		},
+		{
+			"path": "../pollos"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "imagenes"
+	}
+}
